@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juanma Rodon | Creative Builder</title>
+    <meta name="description" content="Portfolio of Juanma Rodon, Web Developer and Creative Builder.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="theme-orange">
+    <!-- Background Grid -->
+    <div class="bg-grid"></div>
+
+    <!-- Dark/Light Mode Switcher -->
+    <button id="mode-toggle" class="mode-toggle glassmorphism" aria-label="Toggle Light/Dark Mode">
+        <i data-feather="sun" class="icon-sun"></i>
+        <i data-feather="moon" class="icon-moon"></i>
+    </button>
+
+    <!-- Scroll Status Sidebar -->
+    <div class="scroll-status">
+        <span class="mono-text">SCROLL STATUS — <span id="scroll-percentage">0</span>%</span>
+        <div class="scroll-bar">
+            <div class="scroll-progress" id="scroll-progress"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Background Giant Text -->
+        <div class="bg-text-layer">
+            <span class="bg-text">CREATOR</span>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">JUANMA <br>RODON</h1>
+                <p class="hero-bio">
+                    Frontend Developer / Web Developer / Creative Builder. Building sharp web experiences, interactive products, and modern interfaces.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5493413578728" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M12.031 0C5.385 0 .003 5.378.003 12.024c0 2.115.549 4.181 1.597 6.002L.001 24l6.115-1.599c1.767 1.002 3.766 1.528 5.915 1.528 6.645 0 12.025-5.38 12.025-12.025S18.675 0 12.031 0zm0 21.961c-1.83 0-3.626-.492-5.197-1.424l-.372-.221-3.864 1.01.103-4.008-.242-.387C1.402 15.421.84 13.743.84 12.024c0-6.173 5.02-11.192 11.191-11.192 6.173 0 11.191 5.02 11.191 11.192s-5.018 11.192-11.191 11.192zM18.17 15.75c-.336-1.68-2.613-2.188-2.784-2.222-.169-.035-.503-.035-.671.134-.168.169-.672.671-.84.84-.168.168-.336.168-.504 0C13.203 14.4 12.42 13.921 11.455 12.87c-.838-.916-1.258-1.503-1.426-1.84-.168-.335-.034-.503.134-.67.133-.135.335-.336.503-.504.168-.168.222-.336.335-.503.113-.169.056-.336 0-.503-.056-.169-.67-1.611-.922-2.2-.245-.573-.482-.497-.671-.505-.168-.008-.335-.008-.503-.008-.168 0-.447.056-.671.335C7.94 6.75 7 7.588 7 9.266c0 1.678 1.175 3.356 1.343 3.524.168.222 2.348 3.585 5.767 5.061.671.289 1.173.447 1.508.558.671.222 1.342.168 1.902.056.559-.112 1.678-.671 1.957-1.342.279-.671.279-1.286.168-1.373z"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                    <a href="#archive" class="btn btn-outline">VIEW ARCHIVE</a>
+                </div>
+            </div>
+            
+            <div class="hero-card glassmorphism">
+                <div class="card-header">
+                    <span class="status-dot"></span> System Status: Online
+                </div>
+                <div class="card-body">
+                    <div class="info-group">
+                        <span class="info-label mono-text">Location</span>
+                        <span class="info-value">Rosario, Argentina</span>
+                    </div>
+                </div>
+                <div class="card-stats">
+                    <div class="stat-box glassmorphism">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label mono-text">Years Exp</span>
+                    </div>
+                    <div class="stat-box glassmorphism">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label mono-text">Deployments</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="stack" class="stack-section">
+            <h2 class="section-title">Tech_Stack <span class="subtitle mono-text">[ systems & languages ]</span></h2>
+            
+            <div class="stack-grid">
+                <div class="stack-column">
+                    <h3 class="stack-heading mono-text">/01 Core Frontend</h3>
+                    <ul class="stack-list">
+                        <li><i data-feather="monitor"></i> HTML5 / CSS3 / JavaScript</li>
+                        <li><i data-feather="layout"></i> React.js / Next.js</li>
+                        <li><i data-feather="wind"></i> Tailwind CSS</li>
+                        <li><i data-feather="framer"></i> Framer Motion</li>
+                    </ul>
+                </div>
+                
+                <div class="stack-column">
+                    <h3 class="stack-heading mono-text">/02 Backend & Scripts</h3>
+                    <ul class="stack-list">
+                        <li><i data-feather="server"></i> Node.js / Express</li>
+                        <li><i data-feather="database"></i> PostgreSQL / MongoDB</li>
+                        <li><i data-feather="terminal"></i> Python / Next API</li>
+                    </ul>
+                </div>
+
+                <div class="stack-column">
+                    <h3 class="stack-heading mono-text">/03 Infrastructure</h3>
+                    <ul class="stack-list">
+                        <li><i data-feather="cloud"></i> Vercel / AWS</li>
+                        <li><i data-feather="git-branch"></i> Git / GitHub Actions</li>
+                        <li><i data-feather="box"></i> Docker</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Archive Section -->
+        <section id="archive" class="archive-section">
+            <h2 class="section-title">Selected_Works <span class="subtitle mono-text">Engineering creative products</span></h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-content">
+                        <h3 class="project-title">Nexus Dashboard</h3>
+                        <p class="project-desc">Advanced modular admin dashboard with real-time analytics.</p>
+                        <div class="project-tags mono-text">
+                            <span>Next.js</span> <span>Tailwind</span> <span>Prisma</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="icon-link"><i data-feather="github"></i></a>
+                        <a href="#" class="icon-link"><i data-feather="external-link"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-content">
+                        <h3 class="project-title">Aura E-Commerce</h3>
+                        <p class="project-desc">High-performance digital storefront with multi-gateway integration.</p>
+                        <div class="project-tags mono-text">
+                            <span>React</span> <span>Node.js</span> <span>Stripe</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="icon-link"><i data-feather="github"></i></a>
+                        <a href="#" class="icon-link"><i data-feather="external-link"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-content">
+                        <h3 class="project-title">Cryptic Terminal</h3>
+                        <p class="project-desc">Web-based terminal emulator for security concepts visualization.</p>
+                        <div class="project-tags mono-text">
+                            <span>Vanilla JS</span> <span>WebSockets</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="icon-link"><i data-feather="github"></i></a>
+                        <a href="#" class="icon-link"><i data-feather="external-link"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-content">
+                        <h3 class="project-title">Motion Agency</h3>
+                        <p class="project-desc">High-end editorial portfolio design for cinematic visual directors.</p>
+                        <div class="project-tags mono-text">
+                            <span>Nuxt</span> <span>GSAP</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="icon-link"><i data-feather="github"></i></a>
+                        <a href="#" class="icon-link"><i data-feather="external-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Let's build something sharp.</h2>
+            <p class="contact-desc">Currently available for freelance projects and full-time opportunities. Hit me up if you want to collaborate.</p>
+            <div class="contact-actions">
+                <a href="mailto:rodonjuanmanuel@gmail.com" class="btn btn-primary">Send an Email</a>
+                <a href="https://github.com/juanmarodon" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Review Code</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="mono-text">© 2026 Juanma Rodon. System Halted.</p>
+        </footer>
+    </main>
+
+    <!-- Theme Switcher Pill -->
+    <div class="theme-switcher glassmorphism">
+        <button class="theme-btn active" data-color="orange" style="background: #ff5722;"></button>
+        <button class="theme-btn" data-color="purple" style="background: #9d4edd;"></button>
+        <button class="theme-btn" data-color="cyan" style="background: #00f5d4;"></button>
+        <button class="theme-btn" data-color="red" style="background: #e63946;"></button>
+    </div>
+
+    <script src="./js/app.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
